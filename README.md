@@ -9,6 +9,10 @@ Chrome or Edge on a real origin (`localhost` or https).
 
 ## Run
 
+Live: https://savant97.github.io/english-word-lists/ (GitHub Pages, https, so the mic works on phones too).
+
+Locally:
+
 ```bash
 npx serve .            # or: python -m http.server 8000
 ```
@@ -16,7 +20,7 @@ npx serve .            # or: python -m http.server 8000
 Open the printed `http://localhost:...` address in Chrome or Edge, choose **speak**, allow the microphone.
 
 Opening `index.html` straight from disk (`file://`) may block the mic; serve it instead.
-Phones on the LAN (`http://192.168...`) are not a secure context, so the mic stays blocked there.
+Phones on the LAN (`http://192.168...`) are not a secure context, so use the Pages link there.
 
 ## Source of truth
 
